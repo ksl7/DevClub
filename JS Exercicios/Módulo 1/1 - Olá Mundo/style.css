@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+
+    background: black;
+
+    color: white;
+
+    margin: 0;
+    padding: 0;
+}
+
+div.dad {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    height: 100vh;
+}
+
+h1.exercise {
+    align-self: center;
+
+    position: absolute;
+    top: 70px;
+}
+
+p.stopwatch {
+    text-align: center;
+}
+
+div.son {
+    display: flex;
+    align-self: center;
+    flex-direction: column;
+    justify-content: center;
+
+    width: 50vw;
+}
+
+h1.helloWorld {
+    align-self: center; 
+    margin-bottom: 35px;
+}
+
+p.description {
+    align-self: center; 
+    text-align: center;
+
+    margin-bottom: 20px;
+
+    width: 650px;
+}
+
+button.callToAction {
+    align-self: center; 
+
+    border: none;
+    background-color: red;
+    border-radius: 9px;
+
+    font-weight: 900;
+
+    padding: 7px;
+}
